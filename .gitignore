@@ -1,0 +1,25 @@
+# AI tooling
+.ai/
+.claude/
+.gemini/
+.codex/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.env
+
+# Flutter
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/pubspec.lock
+app/android/
+app/ios/
+app/web/
+app/windows/
+app/macos/
+app/linux/
