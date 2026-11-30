@@ -42,7 +42,8 @@ class ApiClient {
 
     final http.Response res;
     try {
-      final streamed = await _http.send(request).timeout(const Duration(seconds: 20));
+      // Generous timeout: free-tier hosts can take ~50s to wake from sleep.
+      final streamed = await _http.send(request).timeout(const Duration(seconds: 75));
       res = await http.Response.fromStream(streamed);
     } on TimeoutException {
       throw ApiException('The server took too long to respond.');
