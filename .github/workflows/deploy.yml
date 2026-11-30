@@ -53,7 +53,7 @@ jobs:
         with:
           channel: stable
           cache: true
-      - run: flutter create . --platforms web --project-name tiffin_app
+      - run: flutter create . --platforms web --project-name tiffin_app && rm -f test/widget_test.dart
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos --no-fatal-warnings
       - name: Build

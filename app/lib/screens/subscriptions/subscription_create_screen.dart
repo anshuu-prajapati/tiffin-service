@@ -98,7 +98,7 @@ class _SubscriptionCreateScreenState extends State<SubscriptionCreateScreen> {
                 key: _form,
                 child: ListView(padding: const EdgeInsets.all(16), children: [
                   DropdownButtonFormField<int>(
-                    value: plan?.id,
+                    initialValue: plan?.id,
                     isExpanded: true,
                     decoration: const InputDecoration(labelText: 'Plan'),
                     items: [

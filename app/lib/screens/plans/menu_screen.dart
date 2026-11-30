@@ -141,7 +141,7 @@ class _MenuItemSheetState extends State<MenuItemSheet> {
                   style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
               const SizedBox(height: 16),
               DropdownButtonFormField<int>(
-                value: _day,
+                initialValue: _day,
                 decoration: const InputDecoration(labelText: 'Day'),
                 items: [for (var i = 0; i < 7; i++) DropdownMenuItem(value: i, child: Text(weekdays[i]))],
                 onChanged: (v) => setState(() => _day = v ?? 0),
